@@ -22,22 +22,6 @@ vim.diagnostic.config({
   }
 })
 
-vim.lsp.config("lua_ls", {
-  settings = {
-    Lua = {
-      runtime = {
-        version = 'LuaJIT',
-      },
-      workspace = {
-        library = vim.api.nvim_get_runtime_file("", true),
-      },
-      diagnostics = {
-        globals = { "vim" }
-      }
-    }
-  }
-})
-
 local function rubocop_yml_expected(expecting_rubocop_yml)
   return function(bufnr, on_dir)
     -- Get the name of the current buffer. This will be a full path if a file
