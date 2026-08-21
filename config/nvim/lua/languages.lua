@@ -5,7 +5,8 @@ require("mason-lspconfig").setup({
     "bashls",
     "systemd_lsp",
     "rubocop",
-    "standardrb"
+    "standardrb",
+    "powershell_es"
   }
 })
 

@@ -22,6 +22,7 @@ if [ "$kernel" = "Linux" ]; then
 
 	. scripts/setup-ruby-tools.sh
 	. scripts/setup-node-tools.sh
+	. scripts/setup-pwsh.sh
 	. scripts/setup-k8s-tools.sh
 
 	# Fix for Ghostty Terminfo
