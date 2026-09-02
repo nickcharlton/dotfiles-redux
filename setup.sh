@@ -48,5 +48,6 @@ RCRC="$dotfiles_path/rcrc" rcup -v
 mini_nvim_path="$HOME/.local/share/nvim/site/pack/deps/start/mini.nvim"
 
 if [ ! -d "$mini_nvim_path" ]; then
-	git clone --filter=blob:none git@github.com:nvim-mini/mini.nvim.git "$mini_nvim_path"
+	git clone --filter=blob:none https://github.com/nvim-mini/mini.nvim.git \
+		"$mini_nvim_path"
 fi
