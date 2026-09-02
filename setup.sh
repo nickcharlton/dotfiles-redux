@@ -38,9 +38,9 @@ if [ -n "${CODESPACES+set}" ]; then
 	dotfiles_path="/workspaces/.codespaces/.persistedshare/dotfiles"
 	echo "DOTFILES_DIRS=\"$dotfiles_path\"" >> rcrc
 
-	rm "$HOME/.zshrc"
-	rm "$HOME/.zprofile"
-	rm "$HOME/.gitconfig"
+	rm -f "$HOME/.zshrc"
+	rm -f "$HOME/.zprofile"
+	rm -f "$HOME/.gitconfig"
 fi
 
 RCRC="$dotfiles_path/rcrc" rcup -v
