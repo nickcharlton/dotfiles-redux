@@ -17,6 +17,13 @@ add({
   source = "nvim-telescope/telescope.nvim",
   depends = { "nvim-lua/plenary.nvim" }
 })
+require("telescope").setup({
+  pickers = {
+    find_files = {
+      hidden = true
+    }
+  }
+})
 
 add("nvim-lualine/lualine.nvim")
 require("lualine").setup({
