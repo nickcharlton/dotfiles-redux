@@ -17,9 +17,10 @@ if [ "$kernel" = "Linux" ]; then
 		sudo apt-get install -qy rcm
 	fi
 
-	sudo apt-get install -qy neovim python3-pynvim python3-venv python3-pylsp \
+	sudo apt-get install -qy python3-pynvim python3-venv python3-pylsp \
 		tree tig zsh-syntax-highlighting zsh-autosuggestions shellcheck
 
+	. scripts/install-neovim.sh
 	. scripts/setup-ruby-tools.sh
 	. scripts/setup-node-tools.sh
 	. scripts/setup-pwsh.sh
