@@ -3,7 +3,7 @@
 set -e
 
 chnode_version=0.4.3
-nodebuild_version=5.4.49
+nodebuild_version=6.0.2
 
 if [ ! -d "/usr/local/share/chnode" ]; then
 	curl -Lo chnode-$chnode_version.tar.gz https://github.com/tkareine/chnode/archive/refs/tags/v$chnode_version.tar.gz
